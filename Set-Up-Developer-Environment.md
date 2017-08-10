@@ -1,4 +1,4 @@
-# How-to Set-up a Developer Environment on a Mac
+# How-to Set-up a Dev Environment on a Mac
 _* How to install and use **brew**, the best tool for installing open source packages on the Mac._
 
 _* A basic list of programs worth installing, particularly in data analytics environments._
