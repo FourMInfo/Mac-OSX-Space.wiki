@@ -62,11 +62,10 @@ brew <cask> info # get info in repository
 brew cask zap <cask> # totally uninstall the cask named <cask>
 brew --help
 ```
-10. Create a directory **Scripts** in your path and place these 2 scripts in it.
+10. Create a directory **Scripts** in your path and place these 2 scripts in it:
 
 **[pipupgrade.py](https://github.com/FourMInfo/MacOSXWiki/blob/master/pipupgrade.py)**
-
-**pip3upgrade.py**
+**[pip3upgrade.py](https://github.com/FourMInfo/MacOSXWiki/blob/master/pip3upgrade.py)**
 
 11. Update pip and then run the above scripts after installing brew and then every time you update brew. Be sure to use pip2 and pip3 not pip whenever installing python libraries.
 ```
