@@ -8,8 +8,8 @@ _* How to install open source Python packages w/pip._
 _* VS Code & IntelliJ!_
 
 ## Step-by-step guide
-1. Install Xcode  from the Mac OS X App store. Make sure to open XCode and install the command line tools after XCode is installed.
-1. Install latest version of Xquartz by downloading it from [here](https://www.xquartz.org/).
+1. Install Xcode from the Mac OS X App store. Make sure to open XCode and install the command line tools after XCode is installed.
+1. Install the latest version of Xquartz by downloading it from [here](https://www.xquartz.org/).
 1. Follow instructions [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html) to install Java 8.
 1. Use the standard way to install brew
 ```
@@ -153,4 +153,4 @@ git config -l # check git configuration is set up properly with email and userna
 ```
 18. Download and install [IntelliJ Ultimate](https://www.jetbrains.com/idea/download/#section=mac). Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 19. Download and install the latest version of [Visual Studio Code](https://code.visualstudio.com/Download). Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
-20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting the sbt new feature for generating projects [from templates](http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html). You can learn more about Lightbend project templates at their [Getting Started hub](http://developer.lightbend.com/start/).
+20. Lightbend is deprecating its Activator tool which in the past could be used to download project templates. Instead, they are supporting sbt's new feature for generating projects [from templates](http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html). You can learn more about Lightbend project templates at their [Getting Started hub](http://developer.lightbend.com/start/).
