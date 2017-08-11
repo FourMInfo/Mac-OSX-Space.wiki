@@ -15,11 +15,13 @@ _- VS Code & IntelliJ!_
 	brew update # yes, do it twice
 	brew doctor
 6. Install brew casks and then do another brew update when done
-		brew tap caskroom/cask
-		brew tap caskroom/fonts
-		brew tap theseal/ssh-askpass
-		brew tap microsoft/mssql-preview https://github.com/Microsoft
-		homebrew-mssql-preview
+	```
+	`brew tap caskroom/cask
+	brew tap caskroom/fonts
+	brew tap theseal/ssh-askpass
+	brew tap microsoft/mssql-preview https://github.com/Microsoft
+	homebrew-mssql-preview
+	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 		brew install wget       # some useful bash tools
 		brew install tmux
