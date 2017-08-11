@@ -9,35 +9,39 @@ _- VS Code & IntelliJ!_
 2. Install latest version of Xquartz by downloading it from [here][1].
 3. Follow instructions [here][2] to install Java 8.
 4. Use the standard way to install brew
+	`
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
+	`
 5. Make sure brew is up-to-date and installed properly
 	brew update
 	brew update # yes, do it twice
 	brew doctor
 6. Install brew casks and then do another brew update when done
 	```
-	`brew tap caskroom/cask
+	brew tap caskroom/cask
 	brew tap caskroom/fonts
 	brew tap theseal/ssh-askpass
 	brew tap microsoft/mssql-preview https://github.com/Microsoft
 	homebrew-mssql-preview
 	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
-		brew install wget       # some useful bash tools
-		brew install tmux
-		brew install python     # latest python 2.7 for aws
-		brew install python3    # latest python 3.x for azure and other stuff
-		brew install git        # latest version of git
-		brew install ssh-askpass # needed for rstudio - git integration
-		brew install scala
-		brew install sbt
-		brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
-		brew install mongodb
-		brew install node       # optional - node is heavy duty and not used much in our stack
-		brew install gcc        # needed for R & python stuff
-		brew cask install mactex    # tex for mac
-		brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and enable ligatures to get full value
-		brew install mssql-tools     # for silent install ACCEPT\_EULA=y brew install mssql-tools
+	```
+	brew install wget       # some useful bash tools
+	brew install tmux
+	brew install python     # latest python 2.7 for aws
+	brew install python3    # latest python 3.x for azure and other stuff
+	brew install git        # latest version of git
+	brew install ssh-askpass # needed for rstudio - git integration
+	brew install scala
+	brew install sbt
+	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
+	brew install mongodb
+	brew install node       # optional - node is heavy duty and not used much in our stack
+	brew install gcc        # needed for R & python stuff
+	brew cask install mactex    # tex for mac
+	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and enable ligatures to get full value
+	brew install mssql-tools     # for silent install ACCEPT\_EULA=y brew install mssql-tools
+	```
 8. Update and upgrade brew often.
 		brew update
 		brew upgrade
