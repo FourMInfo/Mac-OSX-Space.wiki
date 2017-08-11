@@ -101,12 +101,12 @@ _- VS Code & IntelliJ!_
 	```
 16. [Here][6] is a sample .bashrc file that supports these and other commands
 17. Some preparations for using git with various programs
-	```
+	\`\`\`
 	ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
-	git config --global user.email "<user>@<company.tld>"
+	git config --global user.email "<user>@\<company.tld\>"
 	git config --global user.name "<github-username>"
 	sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass
-	#needed for rstudio
+	# needed for rstudio
 	ssh -vT git@github.com # so that you can ssh to github properly. Say "yes" to add github to known hosts
 	git config -l # check git configuration is set up properly with email and username
 18. Download and install [IntelliJ Ultimate][7]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
@@ -117,8 +117,17 @@ _- VS Code & IntelliJ!_
 
 Link | Description
 ---|---
-[Brew] | Homepage for Brew Project 
----|---
+[Brew][12] | Homepage for Brew Project 
+[Cask][13] | Brew Cask Doco
+[Pip][14] | Pip Doco
+[Ammonite][15] | Ammonite Doco
+[Java][16] | Java Installation Doco
+[Boto 3][17] | AWS Boto 3 Python SDK Quickstart Doco
+[Azure CLI 2][18] | Azure CLI 2 Guide
+[Azure Python][19] | Azure Python SDK Installation and Resources Doco
+[Bash History][20] | How to Use Bash History Guide
+[Preserve History][21] | Preserve Bash History in Multiple Terminal Windows StackExchange
+[Lightbend Tech Hub][22] | Lightbend Developer Resources
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
@@ -130,3 +139,14 @@ Link | Description
 [9]:	https://code.visualstudio.com/Download
 [10]:	http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html
 [11]:	http://developer.lightbend.com/start/
+[12]:	https://brew.sh/
+[13]:	https://caskroom.github.io
+[14]:	https://pip.pypa.io/en/stable/
+[15]:	http://www.lihaoyi.com/Ammonite/
+[16]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
+[17]:	http://boto3.readthedocs.io/en/latest/guide/quickstart.html
+[18]:	https://docs.microsoft.com/en-us/cli/azure/overview
+[19]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
+[20]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
+[21]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
+[22]:	http://developer.lightbend.com/
