@@ -1,8 +1,8 @@
 # How-to Set-up a Dev Environment on a Mac
 _How to install and use **brew**, the best tool for installing open source packages on the Mac._
-_- A basic list of programs worth installing, particularly in data analytics environments._
-_- How to install open source Python packages w/pip._
-_- VS Code & IntelliJ!_
+- _A basic list of programs worth installing, particularly in data analytics environments._
+- _How to install open source Python packages w/pip._
+- _VS Code & IntelliJ!_
 
 ## Step-by-step guide
 1. Install Xcode  from the Mac OS X App store. Make sure to open XCode and install the command line tools after XCode is installed.
