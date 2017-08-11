@@ -13,16 +13,17 @@ _- VS Code & IntelliJ!_
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
 	```
 5. Make sure brew is up-to-date and installed properly
+	```
 	brew update
 	brew update # yes, do it twice
 	brew doctor
+	```
 6. Install brew casks and then do another brew update when done
 	```
 	brew tap caskroom/cask
 	brew tap caskroom/fonts
 	brew tap theseal/ssh-askpass
-	brew tap microsoft/mssql-preview https://github.com/Microsoft
-	homebrew-mssql-preview
+	brew tap microsoft/mssql-preview https://github.com/Microsoft/homebrew-mssql-preview
 	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
@@ -49,75 +50,66 @@ _- VS Code & IntelliJ!_
 	brew cleanup # remove old versions
 	```
 9. Useful brew commands
-		brew <cask> list <--version> # list installed brews. Must do separately for cask
-		brew cask outdated     # find outdate casks that might need reinstalling
-		brew cask reinstall <cask>
-		brew <cask> search
-		brew <cask> info # get info in repository
-		brew cask zap <cask> # totally uninstall the cask named <cask>
-		brew --help
-10. Create a directory **Scripts** in your path and place these 2 scripts in it.
+	```
+	brew <cask> list <--version> # list installed brews. Must do separately for cask
+	brew cask outdated     # find outdate casks that might need reinstalling
+	brew cask reinstall <cask>
+	brew <cask> search
+	brew <cask> info # get info in repository
+	brew cask zap <cask> # totally uninstall the cask named <cask>
+	brew --help
+	```
+10. Create a directory **Scripts** in your path and place these 2 scripts in it:
+
 **pipupgrade.py**
 
 **pip3upgrade.py**
+
 11. Update pip and then run the above scripts after installing brew and then every time you update brew. Be sure to use pip2 and pip3 not pip whenever installing python libraries.
-> pip2 install --upgrade pip
-> python2 Scripts/pipupgrade.py
-> pip3 install --upgrade pip
-> python3 Scripts/pip3upgrade.py
+	```
+	pip2 install --upgrade pip
+	python2 Scripts/pipupgrade.py
+	pip3 install --upgrade pip
+	python3 Scripts/pip3upgrade.py
+	```
 12. Use  pip3 to install important and useful python packages:
-		pip3 install awscli     # AS now fully supports Python 3 for Lambda. Brew version uses Python 2
-		pip3 install boto3      # AWS python sdk
-		pip3 install paramiko   # python ssh
-		pip3 install PyYAML     # YAML parsing for python
-		pip3 install s3transfer # AWS s3 tools
-		pip3 install azure      # Azure python SDK
-		pip3 install azure-cli  # Azure v2 cli - see below
-		pip3 install pymongo    # mongo python driver
-		pip3 install paramiko   # python ssh
-		pip3 install PyYAML     # YAML parsing for python
-		pip3 install bottle     # python lightweight web framework
+	```
+	pip3 install awscli     # AS now fully supports Python 3 for Lambda. Brew version uses Python 2
+	pip3 install boto3      # AWS python sdk
+	pip3 install paramiko   # python ssh
+	pip3 install PyYAML     # YAML parsing for python
+	pip3 install s3transfer # AWS s3 tools
+	pip3 install azure      # Azure python SDK
+	pip3 install azure-cli  # Azure v2 cli - see below
+	pip3 install pymongo    # mongo python driver
+	pip3 install paramiko   # python ssh
+	pip3 install PyYAML     # YAML parsing for python
+	pip3 install bottle     # python lightweight web framework
+	```
 13. Brew and pip will be used often to install many open source packages and libraries so review their documentation to be familiar with additional features and capabilities.
 14. Since we install Azure CLI tools with pip instead of curl, we need to edit some of the downloaded files as follows:
-		File /usr/local/bin/az change last line to use python3 instead of python
-		python3 -m azure.cli "$@"
+	```
+	# File /usr/local/bin/az change last line to use python3 instead of python
+	python3 -m azure.cli "$@"
+	```
 15. The above edit needs to be done each time pip updates the Azure CLI tools. If you run into problems after an update and the tools don't run properly, try the following:
-		pip3 install --upgrade --no-deps --force-reinstall azure-cli
-		pip3 install azure-cli
-		then do above edit on the file and run
-		source /usr/local/bin/az.completion.sh
+	```
+	pip3 install --upgrade --no-deps --force-reinstall azure-cli
+	pip3 install azure-cli
+	# then do above edit on the file and run
+	source /usr/local/bin/az.completion.sh
+	```
 16. The following is a sample .bashrc file that supports these and other commands:
-		awscli completion
-		complete -C aws\_completer aws
-		to fix LC\_ALL issues in remote shells
-		export LC\_ALL=en\_US.UTF-8
-		export LANG=en\_US.UTF-8
-		define JAVA\_HOME using Oracle supplied command
-		export JAVA\_HOME=$(/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java\_home)
-		For a ipython notebook and pyspark integration
-		if which pyspark > /dev/null; then
-		  export SPARK\_HOME="/usr/local/Cellar/apache-spark/2.1.0/libexec/"   # set to whatever version spark you have. Update when necessary
-		  export PYSPARK\_SUBMIT\_ARGS="--master local[2]"
-		fi
-		ssh keys - add whatever additional keys
-		eval $(ssh-agent)
-		ssh-add -A >/dev/null 2>&1
-		ssh-add -K /Users/<username>/.ssh/id\_rsa >/dev/null 2>&1
-		azure cli 2.x
-		export PATH=/Users/<username>/Library/Python/3.6/bin:/usr/local/sbin:$PATH
-		source /usr/local/bin/az.completion.sh
-		sync history
-		export HISTSIZE=10000
-		export HISTFILESIZE=10000
-		shopt -s histappend
-		export PROMPT\_COMMAND="history -a; ${PROMPT\_COMMAND}"
+
 17. Some preparations for using git with various programs
-		ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
-		git config --global user.email "<user>@<company.tld>"
-		git config --global user.name "<github-username>"
-		sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass #needed for rstudio
-		ssh -vT git@github.com # so that you can ssh to github properly. Say "yes" to add github to known hosts
-		git config -l # check git configuration is set up properly with email and username
+	```
+	ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
+	git config --global user.email "<user>@<company.tld>"
+	git config --global user.name "<github-username>"
+	sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass
+	#needed for rstudio
+	ssh -vT git@github.com # so that you can ssh to github properly. Say "yes" to add github to known hosts
+	git config -l # check git configuration is set up properly with email and username
 18. Download and install [IntelliJ Ultimate][3]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 19. Download and install the latest version of [Visual Studio Code][5]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
 20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting the sbt new feature for generating projects [from templates][6]. You can learn more about Lightbend project templates at their [Getting Started hub][7].
