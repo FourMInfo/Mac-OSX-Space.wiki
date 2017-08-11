@@ -9,9 +9,9 @@ _- VS Code & IntelliJ!_
 2. Install latest version of Xquartz by downloading it from [here][1].
 3. Follow instructions [here][2] to install Java 8.
 4. Use the standard way to install brew
-	`
+	```
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
-	`
+	```
 5. Make sure brew is up-to-date and installed properly
 	brew update
 	brew update # yes, do it twice
@@ -43,9 +43,11 @@ _- VS Code & IntelliJ!_
 	brew install mssql-tools     # for silent install ACCEPT\_EULA=y brew install mssql-tools
 	```
 8. Update and upgrade brew often.
-		brew update
-		brew upgrade
-		brew cleanup # remove old versions
+	```
+	brew update
+	brew upgrade
+	brew cleanup # remove old versions
+	```
 9. Useful brew commands
 		brew <cask> list <--version> # list installed brews. Must do separately for cask
 		brew cask outdated     # find outdate casks that might need reinstalling
