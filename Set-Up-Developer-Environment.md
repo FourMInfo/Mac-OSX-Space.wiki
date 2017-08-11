@@ -114,10 +114,10 @@ _- VS Code & IntelliJ!_
 20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting the sbt new feature for generating projects [from templates][10]. You can learn more about Lightbend project templates at their [Getting Started hub][11].
 
 ## Related Links
-| Link | Description |
-|—|—|
-| [Brew] | Homepage for Brew Project |
-|—|—|
+Link | Description |
+--—|--—|
+[Brew] | Homepage for Brew Project |
+--—|--—|
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
