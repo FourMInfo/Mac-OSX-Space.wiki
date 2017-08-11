@@ -61,9 +61,9 @@ _- VS Code & IntelliJ!_
 	```
 10. Create a directory **Scripts** in your path and place these 2 scripts in it:
 
-**pipupgrade.py**
+**[pipupgrade.py][3]**
 
-**pip3upgrade.py**
+**[pip3upgrade.py][4]**
 
 11. Update pip and then run the above scripts after installing brew and then every time you update brew. Be sure to use pip2 and pip3 not pip whenever installing python libraries.
 	```
@@ -99,8 +99,7 @@ _- VS Code & IntelliJ!_
 	# then do above edit on the file and run
 	source /usr/local/bin/az.completion.sh
 	```
-16. The following is a sample .bashrc file that supports these and other commands:
-
+16. [Here][5] is a sample .bashrc file that supports these and other commands
 17. Some preparations for using git with various programs
 	```
 	ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
@@ -110,13 +109,16 @@ _- VS Code & IntelliJ!_
 	#needed for rstudio
 	ssh -vT git@github.com # so that you can ssh to github properly. Say "yes" to add github to known hosts
 	git config -l # check git configuration is set up properly with email and username
-18. Download and install [IntelliJ Ultimate][3]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-19. Download and install the latest version of [Visual Studio Code][5]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
-20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting the sbt new feature for generating projects [from templates][6]. You can learn more about Lightbend project templates at their [Getting Started hub][7].
+18. Download and install [IntelliJ Ultimate][6]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+19. Download and install the latest version of [Visual Studio Code][8]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
+20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting the sbt new feature for generating projects [from templates][9]. You can learn more about Lightbend project templates at their [Getting Started hub][10].
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
-[3]:	https://www.jetbrains.com/idea/download/#section=mac
-[5]:	https://code.visualstudio.com/Download
-[6]:	http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html
-[7]:	http://developer.lightbend.com/start/
+[3]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pipupgrade.py
+[4]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pip3upgrade.py
+[5]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/.bashrc
+[6]:	https://www.jetbrains.com/idea/download/#section=mac
+[8]:	https://code.visualstudio.com/Download
+[9]:	http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html
+[10]:	http://developer.lightbend.com/start/
