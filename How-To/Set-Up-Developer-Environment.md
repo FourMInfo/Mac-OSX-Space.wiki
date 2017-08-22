@@ -103,10 +103,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	# then do above edit on the file and run
 	source /usr/local/bin/az.completion.sh
 	```
-16.  Install `kubectl` directly from *Azure Container Service*:
-	az acs kubernetes install-cli 
-17. [Here][6] is a sample `.bashrc` file that supports these and other commands
-18. Some preparations for using git with various programs
+16. [Here][6] is a sample `.bashrc` file that supports these and other commands
+17. Some preparations for using git with various programs
 	``` 
 	ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
 	git config --global user.email "<user>@<company.tld>"
@@ -115,9 +113,9 @@ _How to install and use **brew**, the best tool for installing open source packa
 	ssh -vT git@github.com  # so that you can ssh to github properly. Say "yes" to add github to known hosts
 	git config -l # check git configuration is set up properly with email and username
 	```
-19. Download and install [IntelliJ Ultimate][7]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-20. Download and install the latest version of [Visual Studio Code][9]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
-21. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][10]. You can learn more about Lightbend project templates at their [Getting Started hub][11].
+18. Download and install [IntelliJ Ultimate][7]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+19. Download and install the latest version of [Visual Studio Code][9]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
+20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][10]. You can learn more about Lightbend project templates at their [Getting Started hub][11].
 
 ## Related Links
 
