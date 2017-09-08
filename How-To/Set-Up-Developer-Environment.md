@@ -125,11 +125,10 @@ Link | Description
 [Java][18] | Java Installation Doco
 [Boto 3][19] | AWS Boto 3 Python SDK Quickstart Doco
 [Azure CLI 2][20] | Azure CLI 2 Guide
-[ACS with Kubernetes][21] | Azure Container Service with Kubernetes Doco
-[Azure Python][22] | Azure Python SDK Installation and Resources Doco
-[Bash History][23] | How to Use Bash History Guide
-[Preserve History][24] | Preserve Bash History in Multiple Terminal Windows StackExchange
-[Lightbend Tech Hub][25] | Lightbend Developer Resources
+[Azure Python][21] | Azure Python SDK Installation and Resources Doco
+[Bash History][22] | How to Use Bash History Guide
+[Preserve History][23] | Preserve Bash History in Multiple Terminal Windows StackExchange
+[Lightbend Tech Hub][24] | Lightbend Developer Resources
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
@@ -150,8 +149,7 @@ Link | Description
 [18]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
 [19]:	http://boto3.readthedocs.io/en/latest/guide/quickstart.html
 [20]:	https://docs.microsoft.com/en-us/cli/azure/overview
-[21]:	https://docs.microsoft.com/en-us/azure/container-service/kubernetes/
-[22]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
-[23]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
-[24]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
-[25]:	http://developer.lightbend.com/
+[21]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
+[22]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
+[23]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
+[24]:	http://developer.lightbend.com/

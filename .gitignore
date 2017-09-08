@@ -23,8 +23,5 @@ build.sbt
 # Other
 .idea/
 .vscode/
-createACSCluster
-deleteACSCluster
-kubectlInit
-Simple Spark 2.1 ZCluster Template/
 *.log
+*.plist
