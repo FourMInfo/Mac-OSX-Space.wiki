@@ -24,6 +24,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap caskroom/fonts
 	brew tap theseal/ssh-askpass
 	brew tap microsoft/mssql-preview https://github.com/Microsoft/homebrew-mssql-preview
+	brew tap cloudfoundry/tap
 	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
@@ -46,6 +47,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install kubernetes-cli
 	brew install kubernetes-helm
 	brew install kompose
+	brew install cf-cli # IBM Bluemix Cloud Foundry
 	```
 8. Update and upgrade `brew` often.
 	```
@@ -104,35 +106,30 @@ _How to install and use **brew**, the best tool for installing open source packa
 	source /usr/local/bin/az.completion.sh
 	```
 16. [Here][6] is a sample `.bashrc` file that supports these and other commands
-17. Some preparations for using git with various programs
+17. Set up Git and Github following the instructions [here][7]. There is something Mac specific you have to do here:
 	``` 
-	ssh-keygen.exe -b 2048  # generate an ssh-key if you don't have any
-	git config --global user.email "<user>@<company.tld>"
-	git config --global user.name "<github-username>"
 	sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass  # needed for rstudio
-	ssh -vT git@github.com  # so that you can ssh to github properly. Say "yes" to add github to known hosts
-	git config -l # check git configuration is set up properly with email and username
 	```
-18. Download and install [IntelliJ Ultimate][7]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-19. Download and install the latest version of [Visual Studio Code][9]. Add the *Azure Extension Pack,CodeRunner, JSON Tools, Debugger for Chrome, Git Extension Pack, PowerShell, Python, IoT Extension Pack* extensions.
-20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][10]. You can learn more about Lightbend project templates at their [Getting Started hub][11].
+18. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+19. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
+20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
 
 ## Related Links
 
 Link | Description
 ---|---
-[Brew][12] | Homepage for Brew Project 
-[Cask][13] | Brew Cask Doco
-[Pip][14] | Pip Doco
-[Ammonite][15] | Ammonite Doco
-[Java][16] | Java Installation Doco
-[Boto 3][17] | AWS Boto 3 Python SDK Quickstart Doco
-[Azure CLI 2][18] | Azure CLI 2 Guide
-[ACS with Kubernetes][19] | Azure Container Service with Kubernetes Doco
-[Azure Python][20] | Azure Python SDK Installation and Resources Doco
-[Bash History][21] | How to Use Bash History Guide
-[Preserve History][22] | Preserve Bash History in Multiple Terminal Windows StackExchange
-[Lightbend Tech Hub][23] | Lightbend Developer Resources
+[Brew][14] | Homepage for Brew Project 
+[Cask][15] | Brew Cask Doco
+[Pip][16] | Pip Doco
+[Ammonite][17] | Ammonite Doco
+[Java][18] | Java Installation Doco
+[Boto 3][19] | AWS Boto 3 Python SDK Quickstart Doco
+[Azure CLI 2][20] | Azure CLI 2 Guide
+[ACS with Kubernetes][21] | Azure Container Service with Kubernetes Doco
+[Azure Python][22] | Azure Python SDK Installation and Resources Doco
+[Bash History][23] | How to Use Bash History Guide
+[Preserve History][24] | Preserve Bash History in Multiple Terminal Windows StackExchange
+[Lightbend Tech Hub][25] | Lightbend Developer Resources
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
@@ -140,19 +137,21 @@ Link | Description
 [4]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pipupgrade.py
 [5]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pip3upgrade.py
 [6]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/.bashrc
-[7]:	https://www.jetbrains.com/idea/download/#section=mac
-[9]:	https://code.visualstudio.com/Download
-[10]:	http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html
-[11]:	http://developer.lightbend.com/start/
-[12]:	https://brew.sh/
-[13]:	https://caskroom.github.io
-[14]:	https://pip.pypa.io/en/stable/
-[15]:	http://www.lihaoyi.com/Ammonite/
-[16]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
-[17]:	http://boto3.readthedocs.io/en/latest/guide/quickstart.html
-[18]:	https://docs.microsoft.com/en-us/cli/azure/overview
-[19]:	https://docs.microsoft.com/en-us/azure/container-service/kubernetes/
-[20]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
-[21]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
-[22]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
-[23]:	http://developer.lightbend.com/
+[7]:	https://github.com/FourMInfo/DevOps-Space/wiki/Git-and-Github
+[8]:	https://www.jetbrains.com/idea/download/#section=mac
+[10]:	https://code.visualstudio.com/Download
+[11]:	https://github.com/FourMInfo/DevOps-Space/wiki/VSCode
+[12]:	http://www.scala-sbt.org/0.13/docs/sbt-new-and-Templates.html
+[13]:	http://developer.lightbend.com/start/
+[14]:	https://brew.sh/
+[15]:	https://caskroom.github.io
+[16]:	https://pip.pypa.io/en/stable/
+[17]:	http://www.lihaoyi.com/Ammonite/
+[18]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
+[19]:	http://boto3.readthedocs.io/en/latest/guide/quickstart.html
+[20]:	https://docs.microsoft.com/en-us/cli/azure/overview
+[21]:	https://docs.microsoft.com/en-us/azure/container-service/kubernetes/
+[22]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
+[23]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
+[24]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
+[25]:	http://developer.lightbend.com/
