@@ -114,12 +114,13 @@ _How to install and use **brew**, the best tool for installing open source packa
 18. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 19. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
 20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
-21. Set up a Haskell project so you can edit in VS Code:
+21. `Stack` is Haskell’s closest equivalent to `sbt`. You can set up a Haskell project so you can edit in VS Code using stack. You can also use it to build and run the REPL, just like with `sbt`:
 	```
 	stack new <Haskell Project Name>
 	cd <Haskell Project Name>
 	stack setup
 	stack build intero
+	stack ghci    # run the GHC REPL 
 	```
 
 ## Related Links
@@ -137,6 +138,7 @@ Link | Description
 [Bash History][22] | How to Use Bash History Guide
 [Preserve History][23] | Preserve Bash History in Multiple Terminal Windows StackExchange
 [Lightbend Tech Hub][24] | Lightbend Developer Resources
+[Haskell Stack][25] | Haskell Stack Doco
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
@@ -161,3 +163,4 @@ Link | Description
 [22]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
 [23]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
 [24]:	http://developer.lightbend.com/
+[25]:	https://docs.haskellstack.org/en/stable/README/
