@@ -48,6 +48,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install kubernetes-helm
 	brew install kompose
 	brew install cf-cli # IBM Bluemix Cloud Foundry
+	brew install haskell-stack # complete toolset for working with Haskell
 	```
 8. Update and upgrade `brew` often.
 	```
@@ -113,6 +114,13 @@ _How to install and use **brew**, the best tool for installing open source packa
 18. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 19. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
 20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
+21. Set up a Haskell project so you can edit in VS Code:
+	```
+	stack new <Haskell Project Name>
+	cd <Haskell Project Name>
+	stack setup
+	stack build intero
+	```
 
 ## Related Links
 
