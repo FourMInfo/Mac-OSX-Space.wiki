@@ -30,8 +30,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	brew install wget       # some useful bash tools
 	brew install tmux
-	brew install python     # latest python 2.7 for aws
-	brew install python3    # latest python 3.x for azure and other stuff
+	brew install python     # latest python 2.7
+	brew install python3    # latest python 3.x for aws, azure and other stuff
 	brew install git        # latest version of git
 	brew install ssh-askpass # needed for rstudio - git integration
 	brew install scala
@@ -39,11 +39,11 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
 	brew install mongodb
-	brew install node       # optional - node is heavy duty and not used much in our stack
+	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
 	brew install gcc        # needed for R & python stuff
 	brew cask install mactex    # tex for mac
-	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and enable ligatures to get full value
-	brew install mssql-tools     # for silent install ACCEPT\_EULA=y brew install mssql-tools
+	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
+	brew install mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
 	brew install kubernetes-cli
 	brew install kubernetes-helm
 	brew install kompose
@@ -72,7 +72,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 
 **[pip3upgrade.py][5]**
 
-11. Update `pip` and then run the above scripts after installing `brew` and then every time you update `brew`. Be sure to use `pip2` and `pip3` not `pip` whenever installing Python libraries.
+11. Update `pip` and then run the above scripts after installing `brew` and then every time you update `brew`. Be sure to use `pip2` and `pip3` not `pip` whenever installing Python libraries. If possible, try to avoid using Python 2.x.
 	```
 	pip2 install --upgrade pip
 	python2 Scripts/pipupgrade.py
