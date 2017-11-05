@@ -83,40 +83,22 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 12. Use  `pip3` to install important and useful Python packages:
 	```
-	pip3 install awscli     # AS now fully supports Python 3 for Lambda. Brew version uses Python 2
 	pip3 install boto3      # AWS python sdk
 	pip3 install paramiko   # python ssh
 	pip3 install PyYAML     # YAML parsing for python
 	pip3 install s3transfer # AWS s3 tools
-	pip3 install azure      # Azure python SDK
-	pip3 install azure-cli  # Azure v2 cli - see below
-	pip3 install pymongo    # mongo python driver
-	pip3 install paramiko   # python ssh
-	pip3 install PyYAML     # YAML parsing for python
 	pip3 install bottle     # python lightweight web framework
 	```
 13. `brew` and `pip` will be used often to install many open source packages and libraries so review their documentation to be familiar with additional features and capabilities.
-14. Since we install Azure CLI tools with `pip` instead of `curl`, we need to edit some of the downloaded files as follows:
-	```
-	# File /usr/local/bin/az change last line to use python3 instead of python
-	python3 -m azure.cli "$@"
-	```
-15. The above edit needs to be done each time `pip` updates the Azure CLI tools. If you run into problems after an update and the tools don't run properly, try the following:
-	```
-	pip3 install --upgrade --no-deps --force-reinstall azure-cli
-	pip3 install azure-cli
-	# then do above edit on the file and run
-	source /usr/local/bin/az.completion.sh
-	```
-16. [Here][6] is a sample `.bashrc` file that supports these and other commands
-17. Set up Git and Github following the instructions [here][7]. There is something Mac specific you have to do here:
+14. [Here][6] is a sample `.bashrc` file that supports these and other commands
+15. Set up Git and Github following the instructions [here][7]. There is something Mac specific you have to do here:
 	``` 
 	sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass  # needed for rstudio
 	```
-18. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-19. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
-20. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
-21. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
+16. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
+18. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
+19. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
 	```
 	stack new <Haskell Project Name>
 	cd <Haskell Project Name>
