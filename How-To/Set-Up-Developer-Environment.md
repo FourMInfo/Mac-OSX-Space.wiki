@@ -47,6 +47,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install kubernetes-cli
 	brew install kubernetes-helm
 	brew install kompose
+	brew install awscli
+	brew install azure-cli
 	brew install cf-cli # IBM Bluemix Cloud Foundry
 	brew install haskell-stack # complete toolset for working with Haskell
 	```
