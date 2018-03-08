@@ -51,6 +51,12 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install azure-cli
 	brew install cf-cli # IBM Bluemix Cloud Foundry
 	brew install haskell-stack # complete toolset for working with Haskell
+        brew install golang
+        brew install hugo
+        brew install rustup
+        # install the latest version of bash so you can use bash completion
+        brew install bash
+        brew install bash-completion
 	```
 8. Update and upgrade `brew` often.
 	```
