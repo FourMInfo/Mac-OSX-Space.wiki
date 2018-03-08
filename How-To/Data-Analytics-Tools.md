@@ -44,7 +44,7 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	./jupyter-scala --force # need the "force" option if you've previously installed
 	jupyter notebook # run Jupyter to see if you now have a scala option
 	# delete the script - re-download next time you want to install for a new version of scala
-	#When you do, be sure to check first that jupyter-scala supports that version)
+	# When you do, be sure to check first that jupyter-scala supports that version)
 	rm jupyter-scala
 	```
 11. Because Python is still in a bad place 10 years on, you need to add Python 2.7 support to Jupyter:
@@ -69,16 +69,16 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	cd /usr/local/Cellar/apache-spark/2.2.0/libexec/conf/ # be sure to move to the appropriate directory depending on version of spark
 	cp log4j.properties.template log4j.properties
 	vi log4j.properties file
-	  # look for line below and change INFO to ERROR so it looks like this:
-	  log4j.rootCategory=ERROR, console
+	# look for line below and change INFO to ERROR so it looks like this:
+	log4j.rootCategory=ERROR, console
 	```
 14. Modify Spark to install MongoDB connector and CSV datasource packages (other packages can be added as needed):
 	```
 	cd /usr/local/Cellar/apache-spark/2.2.0/libexec/conf/  # be sure to move to the appropriate directory depending on version of spark
 	cp spark-defaults.conf.template spark-defaults.conf
 	vi spark-defaults.conf
-	    # add the following line to the end of the file
-	    spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.11:2.2.0,com.databricks:spark-csv_2.11:1.5.0
+	# add the following line to the end of the file
+	spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.11:2.2.0,com.databricks:spark-csv_2.11:1.5.0
 	```
 15. Add Spark kernels to Jupyter using [Spark Magic][5] (in the past we used [Toree][6] but that doesn’t seem to be as actively developed):
 	```
