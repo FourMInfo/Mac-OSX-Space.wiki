@@ -1,5 +1,5 @@
 # How to Set Up Data Analytics Tools on a Mac
-_Deprecated version of how to install, configure and use various Scala, Python and R data analytics tools on the Mac.
+_Deprecated version of how to install, configure and use various Scala, Python and R data analytics tools on the Mac._
 
 ## Step-by-step guide
 1. Be sure downloaded version of XQuartz (not brew version) is installed.
