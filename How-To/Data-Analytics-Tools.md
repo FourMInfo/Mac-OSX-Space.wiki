@@ -95,8 +95,10 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	# Enable the server extension so that clusters can be programatically changed:
 	jupyter serverextension enable --py sparkmagic
 	```
-16. Spark Magic works with [Livy][7]. Modify the Spark Magic config file so it connects to Spark servers you want–you should look at the [example file][8]for guidance:
+16. Spark Magic works with [Livy][7]. Modify the Spark Magic config file so it connects to Spark servers you want–you should look at the [example file][8] for guidance:
+
 	`vi  \~/.sparkmagic/config.json # enter your Json configuration`
+
 17. 
 
 [1]:	https://mran.microsoft.com/download/#download
