@@ -53,15 +53,15 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	python2 -m ipykernel install
 	# as above check kernel installed properly
 	jupyter notebook
-	 ```
+	```
  12. Add R kernel to Jupyter. Run R in console and then enter the following commands:
-	 ```
+	```
 	packages <- c("repr", "IRdisplay", "evaluate", "crayon", "pbdZMQ", "devtools", "uuid", "digest")
 	ipak(packages)
 	devtools::install\_github('IRkernel/IRkernel')IRkernel::installspec(user = FALSE)
 	#  as above check kernel installed properly
 	jupyter notebook
-	 ```
+	```
 13. Install Spark and modify logging to be less verbose (**this will have to be done every time brew updates the version**):
 	```
 	brew install apache-spark
