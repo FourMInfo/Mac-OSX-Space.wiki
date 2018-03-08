@@ -56,13 +56,13 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	```
  12. Add R kernel to Jupyter. Run R in console and then enter the following commands:
 	```
-        packages <- c("repr", "IRdisplay", "evaluate", "crayon", "pbdZMQ", "devtools", "uuid", "digest")
-        ipak(packages)
-        devtools::install_github('IRkernel/IRkernel')
-        IRkernel::installspec(user = FALSE)
-        # as above check kernel installed properly
-        jupyter notebook
-        ```
+	packages <- c("repr", "IRdisplay", "evaluate", "crayon", "pbdZMQ", "devtools", "uuid", "digest")
+	ipak(packages)
+	devtools::install_github('IRkernel/IRkernel')
+	IRkernel::installspec(user = FALSE)
+	# as above check kernel installed properly
+	jupyter notebook
+	```
 13. Install Spark and modify logging to be less verbose (**this will have to be done every time brew updates the version**):
 	```
 	brew install apache-spark
@@ -97,8 +97,8 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	jupyter serverextension enable --py sparkmagic
 	```
 16. Spark Magic works with [Livy][7]. Modify the Spark Magic config file so it connects to Spark servers you want–you should look at the [example file][8]for guidance:
-	vi  ~/.sparkmagic/config.json # enter your Json configuration
-17. 
+	vi  \~/.sparkmagic/config.json # enter your Json configuration
+\17. 
 
 [1]:	https://mran.microsoft.com/download/#download
 [2]:	https://www.rstudio.com/products/rstudio/download/
