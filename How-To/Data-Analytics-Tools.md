@@ -53,25 +53,24 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	python2 -m ipykernel install
 	# as above check kernel installed properly
 	jupyter notebook
-	```
+	 ```
  12. Add R kernel to Jupyter. Run R in console and then enter the following commands:
-	```
+
 	packages <- c("repr", "IRdisplay", "evaluate", "crayon", "pbdZMQ", "devtools", "uuid", "digest")
 	ipak(packages)
-	devtools::install_github('IRkernel/IRkernel')
-	IRkernel::installspec(user = FALSE)
-	# as above check kernel installed properly
+	devtools::install\_github('IRkernel/IRkernel')IRkernel::installspec(user = FALSE)
+	#  as above check kernel installed properly
 	jupyter notebook
-	```
+
 13. Install Spark and modify logging to be less verbose (**this will have to be done every time brew updates the version**):
 	```
 	brew install apache-spark
-	cd /usr/local/Cellar/apache-spark/2.2.0/libexec/conf/ # be sure to move to the appropriate directory depending on version of spark
+	cd /usr/local/Cellar/apache-spark/2.x.0/libexec/conf/ # be sure to move to the appropriate "x" directory depending on version of spark
 	cp log4j.properties.template log4j.properties
 	vi log4j.properties file
 	# look for line below and change INFO to ERROR so it looks like this:
 	log4j.rootCategory=ERROR, console
-	```
+	  
 14. Modify Spark to install MongoDB connector and CSV datasource packages (other packages can be added as needed):
 	```
 	cd /usr/local/Cellar/apache-spark/2.2.0/libexec/conf/  # be sure to move to the appropriate directory depending on version of spark
