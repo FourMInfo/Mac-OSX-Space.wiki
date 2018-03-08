@@ -97,7 +97,7 @@ _How to install, configure and use various Scala, Python and R data analytics to
 	```
 16. Spark Magic works with [Livy][7]. Modify the Spark Magic config file so it connects to Spark servers you want–you should look at the [example file][8] for guidance:
 
-	`vi  \~/.sparkmagic/config.json # enter your Json configuration`
+	`vi  ~/.sparkmagic/config.json # enter your Json configuration`
 
 17. 
 
