@@ -63,13 +63,14 @@ _Deprecated version of how to install, configure and use various Scala, Python a
 		jupyter notebook
 		```
 13. Install Spark and modify logging to be less verbose (**this will have to be done every time brew updates the version**):
-	\`\`\`
+	```
 	brew install apache-spark
 	cd /usr/local/Cellar/apache-spark/2.x.0/libexec/conf/ # be sure to move to the appropriate "x" directory depending on version of spark
 	cp log4j.properties.template log4j.properties
 	vi log4j.properties file
 	# look for line below and change INFO to ERROR so it looks like this:
 	log4j.rootCategory=ERROR, console
+	```
 14. Modify Spark to install MongoDB connector and CSV datasource packages (other packages can be added as needed):
 	```
 	cd /usr/local/Cellar/apache-spark/2.2.0/libexec/conf/  # be sure to move to the appropriate directory depending on version of spark
@@ -98,7 +99,7 @@ _Deprecated version of how to install, configure and use various Scala, Python a
 
 	`vi  ~/.sparkmagic/config.json # enter your Json configuration`
 
-\17. 
+17. 
 
 [1]:	https://mran.microsoft.com/download/#download
 [2]:	https://www.rstudio.com/products/rstudio/download/
