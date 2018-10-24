@@ -23,32 +23,25 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap caskroom/cask
 	brew tap caskroom/fonts
 	brew tap theseal/ssh-askpass
-	brew tap microsoft/mssql-preview https://github.com/Microsoft/homebrew-mssql-preview
 	brew tap cloudfoundry/tap
 	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
 	brew install wget       # some useful bash tools
 	brew install tmux
-	brew install python     # latest python 2.7
-	brew install python3    # latest python 3.x for aws, azure and other stuff
 	brew install git        # latest version of git
 	brew install ssh-askpass # needed for rstudio - git integration
 	brew install scala
 	brew install sbt
-	brew install coursier/formulas/coursier
+	brew install --HEAD coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
 	brew install mongodb
 	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
 	brew install gcc        # needed for R & python stuff
-	brew cask install mactex    # tex for mac
 	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
 	brew install mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
 	brew install kubernetes-cli
 	brew install kubernetes-helm
-	brew install kompose
-	brew install awscli
-	brew install azure-cli
 	brew install cf-cli # IBM Bluemix Cloud Foundry
 	brew install haskell-stack # complete toolset for working with Haskell
 	brew install golang
@@ -73,34 +66,35 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew cask zap <cask> # totally uninstall the cask named <cask>
 	brew --help
 	```
-10. Create a directory **Scripts** in your path and place these 2 scripts in it:
-
-**[pipupgrade.py][4]**
-
-**[pip3upgrade.py][5]**
-
-11. Update `pip` and then run the above scripts after installing `brew` and then every time you update `brew`. Be sure to use `pip2` and `pip3` not `pip` whenever installing Python libraries. If possible, try to avoid using Python 2.x.
+10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. and then follow the following steps:
 	```
-	pip2 install --upgrade pip
-	python2 Scripts/pipupgrade.py
-	pip3 install --upgrade pip
-	python3 Scripts/pip3upgrade.py
+	mkdir /usr/local/Applications
+	wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+	chmod +x Downloads/Miniconda3-latest-MacOSX-x86_64.sh
+	Downloads/Miniconda3-latest-MacOSX-x86_64.sh
+	# you will be prompted for which directory to put miniconda. Use /usr/local/Applications/miniconda3
 	```
-12. Use  `pip3` to install important and useful Python packages:
+11. Once the installation is complete, add the following lines to your `.bashrc`:
 	```
-	pip3 install boto3      # AWS python sdk
-	pip3 install paramiko   # python ssh
-	pip3 install PyYAML     # YAML parsing for python
-	pip3 install s3transfer # AWS s3 tools
-	pip3 install bottle     # python lightweight web framework
+	# conda
+	. /usr/local/Applications/minconda3/etc/profile.d/conda.sh
+	conda activate   # later you can use this to activate your most often used environment when you start
 	```
-13. `brew` and `pip` will be used often to install many open source packages and libraries so review their documentation to be familiar with additional features and capabilities.
+12. Create a Conda environment for AWS cli:
+	```
+	conda create --name aws -c anaconda python=3.6
+	conda activate aws
+	conda install -c conda-forge awscli ansible boto3
+	```
+13. Create a Conda environment for the Azure cli (unfortunately `pip` is the best option here):
+	```
+	conda create --name azure -c anaconda python=3.6
+	conda activate azure
+	pip install azure-cli
+	```
 14. [Here][6] is a sample `.bashrc` file that supports these and other commands
-15. Set up Git and Github following the instructions [here][7]. There is something Mac specific you have to do here:
-	``` 
-	sudo ln -s /usr/local/bin/ssh-askpass /usr/X11R6/bin/ssh-askpass  # needed for rstudio
-	```
-16. Download and install [IntelliJ Ultimate][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+15. Set up Git and Github following the instructions [here][7].
+16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
 18. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
 19. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
