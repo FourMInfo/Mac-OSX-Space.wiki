@@ -66,7 +66,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew cask zap <cask> # totally uninstall the cask named <cask>
 	brew --help
 	```
-10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. and then follow the following steps:
+10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. Execute the following steps to set Conda up:
 	```
 	mkdir /usr/local/Applications
 	wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
@@ -74,7 +74,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	Downloads/Miniconda3-latest-MacOSX-x86_64.sh
 	# you will be prompted for which directory to put miniconda. Use /usr/local/Applications/miniconda3
 	```
-11. Once the installation is complete, add the following lines to your `.bashrc`:
+11. Once the installation is complete, add the following lines to your `.bashrc` and re-login:
 	```
 	# conda
 	. /usr/local/Applications/minconda3/etc/profile.d/conda.sh
