@@ -7,18 +7,17 @@ _How to install and use **brew**, the best tool for installing open source packa
 ## Step-by-step guide
 1. Install `Xcode`  from the Mac OS X App store. Make sure to open `XCode` and install the command line tools after `XCode` is installed.
 2. Install latest version of `Xquartz` by downloading it from [here][1].
-3. Follow instructions [here][2] to install Java 8.
-4. Use the standard way to [install brew][3]
+3. Use the standard way to [install brew][3]
 	```
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
 	```
-5. Make sure `brew` is up-to-date and installed properly
+4. Make sure `brew` is up-to-date and installed properly
 	```
 	brew update
 	brew update # yes, do it twice
 	brew doctor
 	```
-6. Install `brew casks` and then do another `brew` update when done
+5. Install `brew casks` and then do another `brew` update when done
 	```
 	brew tap caskroom/cask
 	brew tap caskroom/fonts
@@ -28,9 +27,29 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap azure/draft
 	brew tap azure/functions
 	```
+6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
+	```
+	brew cask install java8
+	brew cask install java
+	brew install jenv
+	```
+Add these commands to your `.bashrc` and then run them in your terminal:
+	```
+	export PATH="$HOME/.jenv/bin:$PATH"
+	eval "$(jenv init -)"
+	```
+Add Java 8 to your environments:
+	```
+	jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/
+	```
+Check you have all the Java versions you want:
+	```
+	jenv versions
+	```
+Read [this][18] article to learn more about `jenv` and how to use it properly.
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
-        # some useful bash tools
+	# some useful bash tools
 	brew install wget       
 	brew install wput
 	brew install curl
@@ -39,12 +58,12 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew cask install osxfuse
 	brew install sshfs
 	brew install coreutils
+	brew install readline
 	brew install cfssl
 	brew install tmux
 	brew install git        # latest version of git
 	brew install ssh-askpass # needed for rstudio - git integration
 	# scala related
-	brew install scala
 	brew install sbt
 	brew install --HEAD coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
@@ -53,10 +72,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install mongodb
 	brew install postgresql
 	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
-	brew install gcc        # needed for R & python stuff
 	brew install dotnet
 	brew install mono
-	brew install monoide
 	brew install --no-sandbox mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
 	brew install msodbcsql
 	brew cask install powershell
@@ -121,8 +138,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 15. Set up Git and Github following the instructions [here][7].
 16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
-18. Lightbend is deprecating it's Activator tool which in the past could be used to download project templates. Instead they are supporting `sbt`’s new feature for generating projects [from templates][12]. You can learn more about Lightbend project templates at their [Getting Started hub][13].
-19. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
+18. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
 	```
 	stack new <Haskell Project Name>
 	cd <Haskell Project Name>
@@ -137,19 +153,17 @@ Link | Description
 ---|---
 [Brew][14] | Homepage for Brew Project 
 [Cask][15] | Brew Cask Doco
-[Pip][16] | Pip Doco
 [Ammonite][17] | Ammonite Doco
-[Java][18] | Java Installation Doco
+[Jenv][18] | How to use `jenv`
 [Boto 3][19] | AWS Boto 3 Python SDK Quickstart Doco
 [Azure CLI 2][20] | Azure CLI 2 Guide
 [Azure Python][21] | Azure Python SDK Installation and Resources Doco
 [Bash History][22] | How to Use Bash History Guide
 [Preserve History][23] | Preserve Bash History in Multiple Terminal Windows StackExchange
-[Lightbend Tech Hub][24] | Lightbend Developer Resources
 [Haskell Stack][25] | Haskell Stack Doco
 
 [1]:	https://www.xquartz.org/
-[2]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
+[2]:	https://docs.scala-lang.org/overviews/jdk-compatibility/overview.html
 [3]:	https://brew.sh/
 [4]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pipupgrade.py
 [5]:	https://github.com/FourMInfo/MacOSXWiki/blob/master/pip3upgrade.py
@@ -164,7 +178,7 @@ Link | Description
 [15]:	https://caskroom.github.io
 [16]:	https://pip.pypa.io/en/stable/
 [17]:	http://www.lihaoyi.com/Ammonite/
-[18]:	https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
+[18]:	https://developer.bring.com/blog/configuring-jenv-the-right-way/
 [19]:	http://boto3.readthedocs.io/en/latest/guide/quickstart.html
 [20]:	https://docs.microsoft.com/en-us/cli/azure/overview
 [21]:	https://docs.microsoft.com/en-us/azure/python-how-to-install
