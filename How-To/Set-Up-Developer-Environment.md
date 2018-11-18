@@ -147,6 +147,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	stack build intero
 	stack ghci    # run the GHC REPL 
 	```
+19. Install [Docker for Mac][26]
 
 ## Related Links
 
@@ -187,3 +188,4 @@ Link | Description
 [23]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
 [24]:	http://developer.lightbend.com/
 [25]:	https://docs.haskellstack.org/en/stable/README/
+[26]:	https://docs.docker.com/docker-for-mac/install/
