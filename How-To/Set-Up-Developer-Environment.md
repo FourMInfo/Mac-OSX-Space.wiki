@@ -34,27 +34,20 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install jenv
 	```
 
-Add these commands to your `.bashrc` and then run them in your terminal:
-
+	Add these commands to your `.bashrc` and then run them in your terminal:
 	```
 	export PATH="$HOME/.jenv/bin:$PATH"
 	eval "$(jenv init -)"
 	```
-
-Add Java 8 to your environments:
-
+	Add Java 8 to your environments:
 	```
 	jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/
 	```
-
-Check you have all the Java versions you want:
-
+	Check you have all the Java versions you want:
 	```
 	jenv versions
 	```
-
-Read [this][18] article to learn more about `jenv` and how to use it properly.
-
+	Read [this][18] article to learn more about `jenv` and how to use it properly.
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
 	# some useful bash tools
