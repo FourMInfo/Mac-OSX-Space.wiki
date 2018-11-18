@@ -34,7 +34,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install jenv
 	```
 Add these commands to your `.bashrc` and then run them in your terminal:
-	```bash
+	```
 	export PATH="$HOME/.jenv/bin:$PATH"
 	eval "$(jenv init -)"
 	```
