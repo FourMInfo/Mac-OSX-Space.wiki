@@ -24,31 +24,56 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap caskroom/fonts
 	brew tap theseal/ssh-askpass
 	brew tap cloudfoundry/tap
+	brew tap microsoft/mssql-release
+	brew tap azure/draft
+	brew tap azure/functions
 	```
 7. Install some important/useful programs. Watch the logs as they provide important information for using these programs.
 	```
-	brew install wget       # some useful bash tools
+        # some useful bash tools
+	brew install wget       
+	brew install wput
+	brew install curl
+	brew install bash  # install the latest version of bash so you can use bash completion
+	brew install bash-completion
+	brew cask install osxfuse
+	brew install sshfs
+	brew install coreutils
+	brew install cfssl
 	brew install tmux
 	brew install git        # latest version of git
 	brew install ssh-askpass # needed for rstudio - git integration
+	# scala related
 	brew install scala
 	brew install sbt
 	brew install --HEAD coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
+	brew install coursier
+	# programming related
 	brew install mongodb
+	brew install postgresql
 	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
 	brew install gcc        # needed for R & python stuff
-	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
-	brew install mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
-	brew install kubernetes-cli
-	brew install kubernetes-helm
-	brew install cf-cli # IBM Bluemix Cloud Foundry
-	brew install haskell-stack # complete toolset for working with Haskell
+	brew install dotnet
+	brew install mono
+	brew install monoide
+	brew install --no-sandbox mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
+	brew install msodbcsql
+	brew cask install powershell
 	brew install golang
+	brew install haskell-stack # complete toolset for working with Haskell
 	brew install hugo
 	brew install rustup
-	brew install bash  # install the latest version of bash so you can use bash completion
-	brew install bash-completion
+	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
+	# kubernetes related
+	brew install kubernetes-cli
+	brew install kubernetes-helm
+	brew install draft
+	brew install cf-cli # IBM Bluemix Cloud Foundry
+	brew install openshift-cli
+	# Hashicorp stack
+	brew install terraform
+	brew install vault
 	```
 8. Update and upgrade `brew` often.
 	```
