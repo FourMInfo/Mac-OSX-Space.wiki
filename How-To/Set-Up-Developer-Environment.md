@@ -1,7 +1,7 @@
 # How to Set Up a Dev Environment on a Mac
 _How to install and use **brew**, the best tool for installing open source packages on the Mac._
 - _A basic list of programs worth installing, particularly in data analytics environments._
-- _How to install open source Python packages w/pip._
+- _How to install open source Python packages w/Anaconda._
 - _VS Code & IntelliJ!_
 
 ## Step-by-step guide
@@ -79,7 +79,6 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install msodbcsql
 	brew cask install powershell
 	brew install golang
-	brew install haskell-stack # complete toolset for working with Haskell
 	brew install hugo
 	brew install rustup
 	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
@@ -139,12 +138,16 @@ _How to install and use **brew**, the best tool for installing open source packa
 15. Set up Git and Github following the instructions [here][7].
 16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
-18. `stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with `sbt`:
+18. `Stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with Scala's `sbt`:
 	```
+	# First you need to install it - brew is not reliable here
+	curl -sSL https://get.haskellstack.org/ | sh
+	# Install useful tools in the Stack directory
+	stack build intero weeder hlint --copy-compiler-tool
+	# Create a project - check out [Stack templates][27]
 	stack new <Haskell Project Name>
 	cd <Haskell Project Name>
 	stack setup
-	stack build intero
 	stack ghci    # run the GHC REPL 
 	```
 19. Install [Docker for Mac][26]
@@ -163,6 +166,7 @@ Link | Description
 [Bash History][22] | How to Use Bash History Guide
 [Preserve History][23] | Preserve Bash History in Multiple Terminal Windows StackExchange
 [Haskell Stack][25] | Haskell Stack Doco
+[Setting up Haskell][28] | An opinionated guide to Haskell in 2018
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.scala-lang.org/overviews/jdk-compatibility/overview.html
@@ -187,5 +191,7 @@ Link | Description
 [22]:	https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps
 [23]:	https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows
 [24]:	http://developer.lightbend.com/
-[25]:	https://docs.haskellstack.org/en/stable/README/
+[25]:	https://docs.haskellstack.org/en/v1.0.2/GUIDE/
 [26]:	https://docs.docker.com/docker-for-mac/install/
+[27]:   https://github.com/commercialhaskell/stack-templates
+[28]:   https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/#any-flavor-you-like
