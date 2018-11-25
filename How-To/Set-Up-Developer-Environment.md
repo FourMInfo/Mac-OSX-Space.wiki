@@ -193,5 +193,5 @@ Link | Description
 [24]:	http://developer.lightbend.com/
 [25]:	https://docs.haskellstack.org/en/v1.0.2/GUIDE/
 [26]:	https://docs.docker.com/docker-for-mac/install/
-[27]:   https://github.com/commercialhaskell/stack-templates
-[28]:   https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/#any-flavor-you-like
+[27]:	https://github.com/commercialhaskell/stack-templates
+[28]:	https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/#any-flavor-you-like
