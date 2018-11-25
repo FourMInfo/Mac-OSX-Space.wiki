@@ -144,7 +144,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	curl -sSL https://get.haskellstack.org/ | sh
 	# Install useful tools in the Stack directory
 	stack build intero weeder hlint --copy-compiler-tool
-	# Create a project - check out [Stack templates][27]
+	# Create a project
 	stack new <Haskell Project Name>
 	cd <Haskell Project Name>
 	stack setup
@@ -166,7 +166,8 @@ Link | Description
 [Bash History][22] | How to Use Bash History Guide
 [Preserve History][23] | Preserve Bash History in Multiple Terminal Windows StackExchange
 [Haskell Stack][25] | Haskell Stack Doco
-[Setting up Haskell][28] | An opinionated guide to Haskell in 2018
+[Setting up Haskell][28] | An Opinionated Guide to Haskell in 2018
+[Stack templates][27] | Using Stack Templates to Create a New Project
 
 [1]:	https://www.xquartz.org/
 [2]:	https://docs.scala-lang.org/overviews/jdk-compatibility/overview.html
