@@ -21,6 +21,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	brew tap caskroom/cask
 	brew tap caskroom/fonts
+	brew tap caskroom/versions
 	brew tap theseal/ssh-askpass
 	brew tap cloudfoundry/tap
 	brew tap microsoft/mssql-release
