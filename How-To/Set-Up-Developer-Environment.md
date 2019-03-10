@@ -14,7 +14,6 @@ _How to install and use **brew**, the best tool for installing open source packa
 4. Make sure `brew` is up-to-date and installed properly
 	```
 	brew update
-	brew update # yes, do it twice
 	brew doctor
 	```
 5. Install `brew casks` and then do another `brew` update when done
