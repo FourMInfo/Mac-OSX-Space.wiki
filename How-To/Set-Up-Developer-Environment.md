@@ -27,6 +27,12 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap azure/draft
 	brew tap azure/functions
 	```
+6. The next step is to set up `zsh`. There are many levels of customization possible. You can read a detailed example [here][29]. We will provide a simpler approach. First, you need to install the Fira Code font and `zsh` itself, using brew:
+	```
+	brew cask install font-fira-code # be sure to  later choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
+	brew install zsh 
+	```
+
 6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
 	```
 	brew cask install java8
@@ -81,7 +87,6 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install golang
 	brew install hugo
 	brew install rustup
-	brew cask install font-fira-code # be sure to choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
 	# kubernetes related
 	brew install kubernetes-cli
 	brew install kubernetes-helm
@@ -196,3 +201,4 @@ Link | Description
 [26]:	https://docs.docker.com/docker-for-mac/install/
 [27]:	https://github.com/commercialhaskell/stack-templates
 [28]:	https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/#any-flavor-you-like
+[29]:   https://sourabhbajaj.com/mac-setup/iTerm/zsh.html
