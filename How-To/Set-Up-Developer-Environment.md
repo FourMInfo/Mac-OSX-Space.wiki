@@ -29,9 +29,14 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 6. The next step is to set up `zsh`. There are many levels of customization possible. You can read a detailed example [here][29]. We will provide a simpler approach. First, you need to install the Fira Code font and `zsh` itself, using brew:
 	```
-	brew cask install font-fira-code # be sure to  later choose font firacode in IntelliJ and VS Code and enable ligatures to get full value
-	brew install zsh 
+	brew cask install font-fira-code # be sure to later choose the Fira Code font in IntelliJ and VS Code and enable ligatures to get full value
+	brew install zsh
 	```
+	Then install `Oh My Zsh` a community-driven framework for managing your zsh configuration:
+	```
+	sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+	```
+	There are multiple modifications to the standard OMZ and `zsh` configuration file. You can see a pretty simple one in the `.zshrc` file, found in the files section of this repository. This replaces `.bashrc`. In addition, the specific configurations not related to the shell itself but related to specific installed software are found in the `.zshenv` file, a sample of which--related to the installations below--is also provided.
 
 6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
 	```
@@ -72,9 +77,9 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install ssh-askpass # needed for rstudio - git integration
 	# scala related
 	brew install sbt
-	brew install --HEAD coursier/formulas/coursier
+	brew install coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
-	brew install coursier
+	brew instsll mill
 	# programming related
 	brew install mongodb
 	brew install postgresql
@@ -139,11 +144,21 @@ _How to install and use **brew**, the best tool for installing open source packa
 	conda activate azure
 	pip install azure-cli
 	```
-14. [Here][6] is a sample `.bashrc` file that supports these and other commands
-15. Set up Git and Github following the instructions [here][7].
-16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
-18. `Stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with Scala's `sbt`:
+14. Create a Conda environment for R and RStudio and Jupyter:
+	```
+    conda create --name jupyterr -c anaconda python=3.6
+	conda activate jupyterr
+	conda install -c anaconda jupyter
+	conda install -c conda-forge jupyter_nbextensions_configurator jupyter_contrib_nbextensions
+	conda install -c r r r-irkernel
+	conda install -c r rstudio
+	conda install -c conda-forge spylon-kernel
+	```
+15. [Here][6] is a sample `.bashrc` file that supports these and other commands
+16. Set up Git and Github following the instructions [here][7].
+17. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+18. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
+19. `Stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with Scala's `sbt`:
 	```
 	# First you need to install it - brew is not reliable here
 	curl -sSL https://get.haskellstack.org/ | sh
