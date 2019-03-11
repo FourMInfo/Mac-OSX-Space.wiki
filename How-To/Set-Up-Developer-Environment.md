@@ -116,6 +116,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew <cask> search
 	brew <cask> info # get info in repository
 	brew cask zap <cask> # totally uninstall the cask named <cask>
+	brew Update-reset # when update isn’t working 
 	brew --help
 	```
 10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. Execute the following steps to set Conda up:
