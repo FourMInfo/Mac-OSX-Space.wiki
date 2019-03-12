@@ -152,7 +152,15 @@ _How to install and use **brew**, the best tool for installing open source packa
 	conda install -c conda-forge jupyter_nbextensions_configurator jupyter_contrib_nbextensions
 	conda install -c r r r-irkernel
 	conda install -c r rstudio
+	brew install apache-spark
+	SCALA_VERSION=2.12.8 ALMOND_VERSION=0.3.1
+	coursier bootstrap -r jitpack -i user -I user:sh.almond:scala-kernel-api_$SCALA_VERSION:$ALMOND_VERSION \
+	sh.almond:scala-kernel_$SCALA_VERSION:$ALMOND_VERSION -o almond
+	almond —-install
+	rm -rf almond
+	conda install -c conda-forge jupyterlab
 	conda install -c conda-forge spylon-kernel
+	python -m spylon_kernel install
 	```
 15. [Here][6] is a sample `.bashrc` file that supports these and other commands
 16. Set up Git and Github following the instructions [here][7].
