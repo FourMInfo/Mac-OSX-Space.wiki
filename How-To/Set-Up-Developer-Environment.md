@@ -79,15 +79,14 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install sbt
 	brew install coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
-	brew instsll mill
+	brew install mill
 	# programming related
 	brew install mongodb
 	brew install postgresql
 	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
 	brew install dotnet
 	brew install mono
-	brew install --no-sandbox mssql-tools     # for silent "install ACCEPT\_EULA=y brew install mssql-tools"
-	brew install msodbcsql
+	brew install msodbcsql17 mssql-tools
 	brew cask install powershell
 	brew install golang
 	brew install hugo
@@ -116,7 +115,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew <cask> search
 	brew <cask> info # get info in repository
 	brew cask zap <cask> # totally uninstall the cask named <cask>
-	brew Update-reset # when update isn’t working 
+	brew update-reset # when update isn’t working 
 	brew --help
 	```
 10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. Execute the following steps to set Conda up:
