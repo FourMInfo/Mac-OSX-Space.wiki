@@ -67,10 +67,10 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install curl
 	brew install bash  # install the latest version of bash so you can use bash completion
 	brew install bash-completion
-#	brew cask install osxfuse
-#	brew install sshfs.              # because of glib/python dependency install with Conda instead 
+	# brew cask install osxfuse
+	# brew install sshfs              # because of glib/python dependency install with Conda instead 
 	brew install coreutils
-	brew install readline
+	brew install deadline
 	brew install cfssl
 	brew install tmux
 	brew install git        # latest version of git
