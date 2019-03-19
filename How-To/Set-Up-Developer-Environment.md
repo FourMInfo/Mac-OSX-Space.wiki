@@ -67,8 +67,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install curl
 	brew install bash  # install the latest version of bash so you can use bash completion
 	brew install bash-completion
-	brew cask install osxfuse
-	brew install sshfs
+#	brew cask install osxfuse
+#	brew install sshfs.              # because of glib/python dependency install with Conda instead 
 	brew install coreutils
 	brew install readline
 	brew install cfssl
@@ -136,12 +136,13 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	conda create --name aws -c anaconda python=3.6
 	conda activate aws
-	conda install -c conda-forge awscli ansible boto3
+	conda install -c conda-forge awscli ansible boto3 fs.sshfs
 	```
 13. Create a Conda environment for the Azure cli (unfortunately `pip` is the best option here):
 	```
 	conda create --name azure -c anaconda python=3.6
 	conda activate azure
+	conda install -c conda-forge fs.sshfs
 	pip install azure-cli
 	```
 14. Create a Conda environment for R and RStudio and Jupyter:
@@ -149,7 +150,7 @@ _How to install and use **brew**, the best tool for installing open source packa
     conda create --name jupyterr -c anaconda python=3.6
 	conda activate jupyterr
 	conda install -c anaconda jupyter
-	conda install -c conda-forge jupyter_nbextensions_configurator jupyter_contrib_nbextensions
+	conda install -c conda-forge jupyter_nbextensions_configurator jupyter_contrib_nbextensions fs.sshfs
 	conda install -c r r r-irkernel
 	conda install -c r rstudio
 	brew install apache-spark
