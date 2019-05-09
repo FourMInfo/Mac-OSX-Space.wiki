@@ -53,7 +53,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	Add Java 8 to your environments:
 	```
-	jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/
+	jenv add /Library/Java/JavaVirtualMachines/adoptopenjdk-8-openj9.jdk/Contents/Home/
 	```
 	Check you have all the Java versions you want:
 	```
