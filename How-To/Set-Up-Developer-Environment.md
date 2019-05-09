@@ -68,8 +68,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install curl
 	brew install bash  # install the latest version of bash so you can use bash completion
 	brew install bash-completion
-	# brew cask install osxfuse
-	# brew install sshfs              # because of glib/python dependency install with Conda instead 
+	brew cask install osxfuse
+	brew install sshfs
 	brew install coreutils
 	brew install deadline
 	brew install cfssl
@@ -78,7 +78,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install ssh-askpass # needed for rstudio - git integration
 	# scala related
 	brew install sbt
-	brew install coursier/formulas/coursier
+	brew install coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
 	brew install mill
 	# programming related
@@ -101,6 +101,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 	# Hashicorp stack
 	brew install terraform
 	brew install vault
+	brew install azure-cli
+	brew install mosh
 	```
 8. Update and upgrade `brew` often.
 	```
@@ -139,14 +141,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	conda activate aws
 	conda install -c conda-forge awscli ansible boto3 fs.sshfs
 	```
-13. Create a Conda environment for the Azure cli (unfortunately `pip` is the best option here):
-	```
-	conda create --name azure -c anaconda python=3.6
-	conda activate azure
-	conda install -c conda-forge fs.sshfs
-	pip install azure-cli
-	```
-14. Create a Conda environment for R and RStudio and Jupyter:
+13. Create a Conda environment for R and RStudio and Jupyter:
 	```
     conda create --name jupyterr -c anaconda python=3.6
 	conda activate jupyterr
@@ -164,11 +159,11 @@ _How to install and use **brew**, the best tool for installing open source packa
 	conda install -c conda-forge spylon-kernel
 	python -m spylon_kernel install
 	```
-15. [Here][6] is a sample `.bashrc` file that supports these and other commands
-16. Set up Git and Github following the instructions [here][7].
-17. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
-18. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
-19. `Stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with Scala's `sbt`:
+14. [Here][6] is a sample `.bashrc` file that supports these and other commands
+15. Set up Git and Github following the instructions [here][7].
+16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
+17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
+18. `Stack` is Haskell’s closest equivalent to `sbt`. Along with the VS Code Intero plugin, it is the easiest way to work with the Haskell ecosystem. You can set up a Haskell project so you can edit in VS Code using `stack`  as in the instructions below. You can also use it to run the REPL, and subsequently build and run programs, just like with Scala's `sbt`:
 	```
 	# First you need to install it - brew is not reliable here
 	curl -sSL https://get.haskellstack.org/ | sh
