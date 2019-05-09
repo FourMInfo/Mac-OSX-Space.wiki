@@ -26,6 +26,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew tap microsoft/mssql-release
 	brew tap azure/draft
 	brew tap azure/functions
+	brew tap AdoptOpenJDK/openjdk
 	```
 6. The next step is to set up `zsh`. There are many levels of customization possible. You can read a detailed example [here][29]. We will provide a simpler approach. First, you need to install the Fira Code font and `zsh` itself, using brew:
 	```
@@ -40,8 +41,8 @@ _How to install and use **brew**, the best tool for installing open source packa
 
 6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
 	```
-	brew cask install java8
-	brew cask install java
+	brew cask install adoptopenjdk8-openj9
+	brew cask install adoptopenjdk12-openj9
 	brew install jenv
 	```
 
