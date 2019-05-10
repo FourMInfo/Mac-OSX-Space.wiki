@@ -125,11 +125,11 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	mkdir /usr/local/Applications
 	wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
-	chmod +x Downloads/Miniconda3-latest-MacOSX-x86_64.sh
-	Downloads/Miniconda3-latest-MacOSX-x86_64.sh
+	chmod +x Miniconda3-latest-MacOSX-x86_64.sh
+	./Miniconda3-latest-MacOSX-x86_64.sh
 	# you will be prompted for which directory to put miniconda. Use /usr/local/Applications/miniconda3
 	```
-11. Once the installation is complete, add the following lines to your `.bashrc` and re-login:
+11. Once the installation is complete, add the following lines to your `.bashrc` OR `.zshrc` and re-login:
 	```
 	# conda
 	. /usr/local/Applications/minconda3/etc/profile.d/conda.sh
