@@ -44,6 +44,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 	brew cask install adoptopenjdk8-openj9
 	brew cask install adoptopenjdk14-openj9
+	brew cask install adoptopenjdk14-openj9
 	brew install jenv
 	```
 
@@ -84,7 +85,6 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
 	brew install mill
 	# programming related
-	brew install mongodb
 	brew install postgresql
 	brew install node       # optional. Node is heavy duty so only install if your really need it (consider ScalaJS and e.g. http4s instead)
 	brew install dotnet
