@@ -9,7 +9,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 2. Install latest version of `Xquartz` by downloading it from [here][1].
 3. Use the standard way to [install brew][3]
 	```
-	/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
 	```
 4. Make sure `brew` is up-to-date and installed properly
 	```
