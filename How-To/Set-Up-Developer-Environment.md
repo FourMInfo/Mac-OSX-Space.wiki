@@ -80,7 +80,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install ssh-askpass # needed for rstudio - git integration
 	# scala related
 	brew install sbt
-	brew install coursier
+	brew install coursier/formulas/coursier
 	brew install ammonite-repl  # ammonite repl basics. Ammonite is an extremely useful scala repl tool with many add on features.
 	brew install mill
 	# programming related
