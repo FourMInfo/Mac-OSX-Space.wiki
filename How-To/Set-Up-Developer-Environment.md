@@ -9,7 +9,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 2. Install latest version of `Xquartz` by downloading it from [here][1].
 3. Use the standard way to [install brew][3]
 	```
-	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
+	/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 	```
 4. Make sure `brew` is up-to-date and installed properly
 	```
@@ -31,9 +31,10 @@ _How to install and use **brew**, the best tool for installing open source packa
 6. The next step is to set up `zsh`. There are many levels of customization possible. You can read a detailed example [here][29]. We will provide a simpler approach. First, you need to install the Fira Code font and `zsh` itself, using brew:
 	```
 	brew cask install font-fira-code # be sure to later choose the Fira Code font in IntelliJ and VS Code and enable ligatures to get full value
-	brew install zsh
+	# This is optional since zsh is now default. Use brew if you don't trust Apple will update
+	#brew install zsh
 	```
-	Then install `Oh My Zsh` a community-driven framework for managing your zsh configuration:
+	If you  do want to use the brew version of zsh then follow the instructions [here][]. Then install `Oh My Zsh` a community-driven framework for managing your zsh configuration:
 	```
 	sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 	```
@@ -42,7 +43,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
 	```
 	brew cask install adoptopenjdk8-openj9
-	brew cask install adoptopenjdk12-openj9
+	brew cask install adoptopenjdk14-openj9
 	brew install jenv
 	```
 
@@ -67,8 +68,9 @@ _How to install and use **brew**, the best tool for installing open source packa
 	brew install wput
 	brew install curl
 	brew install bash  # install the latest version of bash so you can use bash completion
-	brew install bash-completion
-	brew cask install osxfuse
+	# Next two are optional
+	#brew install bash-completion
+	#brew cask install osxfuse
 	brew install sshfs
 	brew install coreutils
 	brew install deadline
@@ -222,3 +224,4 @@ Link | Description
 [27]:	https://github.com/commercialhaskell/stack-templates
 [28]:	https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/#any-flavor-you-like
 [29]:   https://sourabhbajaj.com/mac-setup/iTerm/zsh.html
+[30]:   https://rick.cogley.info/post/use-homebrew-zsh-instead-of-the-osx-default/
