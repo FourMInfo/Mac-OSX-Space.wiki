@@ -34,7 +34,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 	# This is optional since zsh is now default. Use brew if you don't trust Apple will update
 	#brew install zsh
 	```
-	If you  do want to use the brew version of zsh then follow the instructions [here][]. Then install `Oh My Zsh` a community-driven framework for managing your zsh configuration:
+	If you  do want to use the brew version of zsh then follow the instructions [here][30]. Then install `Oh My Zsh` a community-driven framework for managing your zsh configuration:
 	```
 	sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 	```
