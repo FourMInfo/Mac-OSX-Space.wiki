@@ -43,7 +43,7 @@ _How to install and use **brew**, the best tool for installing open source packa
 6. Currently, you need Java 8 to compile Scala code (see [this article][2] on Scala-Java Compatibility). Given Oracle's change in Java licensing terms you should use OpenJdk for new versions. This makes installing Java a bit more complicated than in the past:
 	```
 	brew cask install adoptopenjdk8-openj9
-	brew cask install adoptopenjdk14-openj9
+	brew cask install adoptopenjdk13-openj9
 	brew cask install adoptopenjdk14-openj9
 	brew install jenv
 	```
@@ -125,17 +125,15 @@ _How to install and use **brew**, the best tool for installing open source packa
 	```
 10. Python and R are such fusterclucks that installing them using `brew` and without environments is extremely problematic. The best tool to use is `Anaconda`. Execute the following steps to set Conda up:
 	```
-	mkdir /usr/local/Applications
-	wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
-	chmod +x Miniconda3-latest-MacOSX-x86_64.sh
-	./Miniconda3-latest-MacOSX-x86_64.sh
-	# you will be prompted for which directory to put miniconda. Use /usr/local/Applications/miniconda3
+	# Do NOT use Continuum's own PoS GUI installer
+	brew cask install anaconda
 	```
-11. Once the installation is complete, add the following lines to your `.bashrc` OR `.zshrc` and re-login:
+11. Once the installation is complete, run the following command and then open a new terminal:
 	```
-	# conda
-	. /usr/local/Applications/minconda3/etc/profile.d/conda.sh
-	conda activate   # later you can use this to activate your most often used environment when you start
+	init conda zsh
+	# in the new terminal window do the follwing
+	sudo chown -R $USER:staff .conda
+	conda update --all
 	```
 12. Create a Conda environment for AWS cli:
 	```
@@ -143,25 +141,24 @@ _How to install and use **brew**, the best tool for installing open source packa
 	conda activate aws
 	conda install -c conda-forge awscli ansible boto3 fs.sshfs
 	```
-13. Create a Conda environment for R and RStudio and Jupyter:
+13. Create a Conda environment for Jupyter:
 	```
-    conda create --name jupyterr -c anaconda python=3.6
-	conda activate jupyterr
-	conda install -c anaconda jupyter
+	conda create --name jupyter -clone base
+	conda activate jupyter
 	conda install -c conda-forge jupyter_nbextensions_configurator jupyter_contrib_nbextensions fs.sshfs
-	conda install -c r r r-irkernel
-	conda install -c r rstudio
 	brew install apache-spark
-	SCALA_VERSION=2.12.8 ALMOND_VERSION=0.3.1
-	coursier bootstrap -r jitpack -i user -I user:sh.almond:scala-kernel-api_$SCALA_VERSION:$ALMOND_VERSION \
-	sh.almond:scala-kernel_$SCALA_VERSION:$ALMOND_VERSION -o almond
-	almond —-install
-	rm -rf almond
-	conda install -c conda-forge jupyterlab
-	conda install -c conda-forge spylon-kernel
-	python -m spylon_kernel install
+	# install almond and create jupyter kernels
+	SCALA_VERSION=2.12.9 ALMOND_VERSION=0.9.1
+	coursier bootstrap \
+	    -r jitpack \
+	    -i user -I user:sh.almond:scala-kernel-api_$SCALA_VERSION:$ALMOND_VERSION \
+	    sh.almond:scala-kernel_$SCALA_VERSION:$ALMOND_VERSION \
+	    --sources --default=true \
+	    -o almond-scala-2.12
+	./almond-scala-2.12 --install --id scala212 --display-name "Scala (2.12)"
+	rm -f almond-scala-2.12
 	```
-14. [Here][6] is a sample `.bashrc` file that supports these and other commands
+14. [Here][6] is a sample `.zshrc` file that supports these and other commands
 15. Set up Git and Github following the instructions [here][7].
 16. Download and install [IntelliJ][8]. Follow the instructions for setup as listed in the Windows version (there might be very slight variations). To set up for Github follow instructions [here]().
 17. Download and install the latest version of [Visual Studio Code][10].  Set it up following the instructions [here][11].
